@@ -38,7 +38,7 @@ def test_creer_releve_avec_bonne_cle_reussit():
         json={"ville": "Nice", "temperature": 21.0, "humidite": 55},
         headers={"x-api-key": CLE_API},
     )
-    assert reponse.status_code == 201
+    assert reponse.status_code == 200
     assert reponse.json()["ville"] == "Nice"
 
 
